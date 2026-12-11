@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Browse reported zebrafish marker expression by marker, anatomical site, or paper.">
+  <meta name="theme-color" content="#f5f5f2">
+  <title>Zebrafish Evidence Atlas</title>
+  <link rel="stylesheet" href="./styles.css">
+  <script defer src="./data/catalog.js"></script>
+  <script defer src="./atlas.js"></script>
+</head>
+<body>
+  <a class="skip-link" href="#workspace">Skip to results</a>
+  <header class="topbar">
+    <div class="topbar-inner">
+      <a class="brand" href="#view=markers">Zebrafish Evidence Atlas</a>
+      <nav class="tabs" aria-label="Primary">
+        <a class="tab" data-view="markers" href="#view=markers">Markers</a>
+        <a class="tab" data-view="regions" href="#view=regions">Regions</a>
+        <a class="tab" data-view="papers" href="#view=papers">Papers</a>
+        <a class="tab" data-view="about" href="#view=about">About</a>
+      </nav>
+    </div>
+  </header>
+  <main class="shell">
+    <section class="intro" aria-labelledby="page-title">
+      <div>
+        <h1 id="page-title">Explore marker expression</h1>
+        <p id="page-description">Choose a marker and reported site to read the source passage.</p>
+      </div>
+      <div class="counts" id="counts" aria-label="Published evidence counts"></div>
+    </section>
+    <div class="layout" id="workspace" tabindex="-1">
+      <aside class="sidebar panel" id="sidebar" aria-labelledby="browse-title">
+        <div class="sidebar-head">
+          <h2 id="browse-title">Markers</h2>
+          <label class="search" for="search">
+            <span class="magnifier" aria-hidden="true"></span>
+            <span class="sr-only" id="search-label">Search markers or aliases</span>
+            <input id="search" type="search" placeholder="Search marker or alias" autocomplete="off" maxlength="160">
+          </label>
+        </div>
+        <div class="marker-results" id="results"></div>
+        <div id="sidebar-pages"></div>
+      </aside>
+      <section id="main-view" class="main-view" aria-label="Browse results" tabindex="-1">
+        <div class="panel text-panel"><h2>Loading evidence</h2></div>
+      </section>
+      <aside id="evidence" class="evidence panel" aria-label="Source evidence" tabindex="-1" hidden></aside>
+    </div>
+  </main>
+  <noscript><p class="noscript">Enable JavaScript to browse the evidence.</p></noscript>
+  <div id="status" class="sr-only" role="status" aria-live="polite"></div>
+</body>
+</html>

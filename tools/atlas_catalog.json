@@ -1,0 +1,2590 @@
+{
+  "version": 1,
+  "source": {
+    "retrieved_utc": "2026-12-07T16:55:24.369810+00:00",
+    "source": "https://api.mapzebrain.org/api/load_region_data_by_version/",
+    "viewer": "https://mapzebrain.org/atlas/2d",
+    "version": {
+      "number": "2.0",
+      "display_name": "2.0 (MECE, 2024)",
+      "color": "#2D9E2D",
+      "description": "",
+      "default_version": true
+    },
+    "regions": 112,
+    "response_sha256": "161c87e25071eaa4a1d1dc8b97fd60e234c9913f6ba4fab40b97ec85a4715875",
+    "regions_sha256": "c2e6d76edf80c63cd71f840cb77124fa28e4429f5b6328c0b6f8e12ed8e0b2ce",
+    "note": "Region version is 2.0; current mask URLs may contain asset revision v2.0.1. IDs are not voxel label values."
+  },
+  "zfa_source": "https://raw.githubusercontent.com/ZFIN/zebrafish-anatomical-ontology/master/zfa.obo",
+  "zfa_sha256": "ee378cb00699a69d8b6fb7c608041ae11db97f0caab5570d63982a9a2d18ee25",
+  "zfa_data_version": "releases/2026-07-16",
+  "mapping_policy": "Unique exact name/synonym match; no fuzzy cross-ontology equivalence. Abbreviations require source context. Not an exhaustive synonym inventory.",
+  "regions": [
+    {
+      "region_id": "1044",
+      "region_name": "preoptic area",
+      "parent_id": "1098",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "preoptic area",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "area praeoptica",
+          "source": "ZFA:0000470",
+          "relation": "exact"
+        },
+        {
+          "text": "area preoptica",
+          "source": "ZFA:0000470",
+          "relation": "exact"
+        },
+        {
+          "text": "preoptic region",
+          "source": "ZFA:0000470",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000470",
+        "name": "preoptic area",
+        "exact_synonyms": [
+          "area praeoptica",
+          "area preoptica",
+          "preoptic region"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1045",
+      "region_name": "thalamus proper",
+      "parent_id": "1053",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "thalamus proper",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1046",
+      "region_name": "subpallium (ventral telencephalon)",
+      "parent_id": "1142",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "subpallium",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "subpallium (ventral telencephalon)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "ventral telencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "area ventralis telencephali",
+          "source": "ZFA:0000304",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000304",
+        "name": "ventral telencephalon",
+        "exact_synonyms": [
+          "area ventralis telencephali",
+          "subpallium"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1047",
+      "region_name": "pituitary (hypophysis)",
+      "parent_id": "1098",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "hypophysis",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pituitary",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pituitary (hypophysis)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000118",
+        "name": "hypophysis",
+        "exact_synonyms": [
+          "pituitary"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1048",
+      "region_name": "olfactory epithelium",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "olfactory epithelium",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "nasal epithelium",
+          "source": "ZFA:0000554",
+          "relation": "exact"
+        },
+        {
+          "text": "nasal sensory epithelium",
+          "source": "ZFA:0000554",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000554",
+        "name": "olfactory epithelium",
+        "exact_synonyms": [
+          "nasal epithelium",
+          "nasal sensory epithelium"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1049",
+      "region_name": "tegmentum (midbrain tegmentum)",
+      "parent_id": "1130",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "midbrain tegmentum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "tegmentum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "tegmentum (midbrain tegmentum)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "mesencephalic tegmentum",
+          "source": "ZFA:0000160",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000160",
+        "name": "tegmentum",
+        "exact_synonyms": [
+          "mesencephalic tegmentum",
+          "midbrain tegmentum"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1050",
+      "region_name": "inferior dorsal medulla oblongata",
+      "parent_id": "1104",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior dorsal medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1051",
+      "region_name": "retina",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "retina",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinas",
+          "source": "ZFA:0000152",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000152",
+        "name": "retina",
+        "exact_synonyms": [
+          "retinas"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1052",
+      "region_name": "inferior olive",
+      "parent_id": "1059",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior olive",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000215",
+        "name": "inferior olive",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1053",
+      "region_name": "thalamus (alar prosomere 2, dorsal thalamus)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "alar prosomere 2",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "dorsal thalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "thalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "thalamus (alar prosomere 2, dorsal thalamus)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": [
+        "ZFA:0000653",
+        "ZFA:0001215"
+      ]
+    },
+    {
+      "region_id": "1054",
+      "region_name": "boundary zone between SFGS and SGC",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "boundary zone between SFGS and SGC",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1055",
+      "region_name": "intermediate ventral medulla oblongata (remaining)",
+      "parent_id": "1081",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate ventral medulla oblongata (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1056",
+      "region_name": "anterior lateral line ganglion",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "anterior lateral line ganglion",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "anterior lateral line ganglia",
+          "source": "ZFA:0001391",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001391",
+        "name": "anterior lateral line ganglion",
+        "exact_synonyms": [
+          "anterior lateral line ganglia"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1057",
+      "region_name": "intermediate dorsal medulla oblongata stripe 4",
+      "parent_id": "1110",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate dorsal medulla oblongata stripe 4",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1058",
+      "region_name": "superior dorsal medulla oblongata stripe 5",
+      "parent_id": "1065",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata stripe 5",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1059",
+      "region_name": "inferior ventral medulla oblongata (entire)",
+      "parent_id": "1104",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior ventral medulla oblongata (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1060",
+      "region_name": "pineal complex (epiphysis)",
+      "parent_id": "1053",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "epiphysis",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pineal complex",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pineal complex (epiphysis)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pineal gland",
+          "source": "existing reviewed region_mappings.json",
+          "relation": "source_narrower"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": [
+        "ZFA:0000019",
+        "ZFA:0001359"
+      ]
+    },
+    {
+      "region_id": "1061",
+      "region_name": "eminentia thalami",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "eminentia thalami",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "thalamic eminence",
+          "source": "ZFA:0007010",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0007010",
+        "name": "thalamic eminence",
+        "exact_synonyms": [
+          "eminentia thalami"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1062",
+      "region_name": "trochlear motor nucleus",
+      "parent_id": "1093",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "trochlear motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "motor nucleus IV",
+          "source": "ZFA:0000450",
+          "relation": "exact"
+        },
+        {
+          "text": "nIV",
+          "source": "ZFA:0000450",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000450",
+        "name": "trochlear motor nucleus",
+        "exact_synonyms": [
+          "motor nucleus IV",
+          "nIV"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1063",
+      "region_name": "habenula",
+      "parent_id": "1053",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "habenula",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "habenulae",
+          "source": "ZFA:0000213",
+          "relation": "exact"
+        },
+        {
+          "text": "habenular nucleus",
+          "source": "ZFA:0000213",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000213",
+        "name": "habenula",
+        "exact_synonyms": [
+          "habenulae",
+          "habenular nucleus"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1064",
+      "region_name": "inferior raphe",
+      "parent_id": "1059",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior raphe",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1065",
+      "region_name": "superior dorsal medulla oblongata",
+      "parent_id": "1068",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1066",
+      "region_name": "superior dorsal medulla oblongata stripe 4",
+      "parent_id": "1065",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata stripe 4",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1067",
+      "region_name": "dorsal habenula",
+      "parent_id": "1063",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "dorsal habenula",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1068",
+      "region_name": "superior medulla oblongata",
+      "parent_id": "1096",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1069",
+      "region_name": "intermediate dorsal medulla oblongata stripe 5",
+      "parent_id": "1110",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate dorsal medulla oblongata stripe 5",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1070",
+      "region_name": "inferior dorsal medulla oblongata stripe 1",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior dorsal medulla oblongata stripe 1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1071",
+      "region_name": "facial motor nucleus",
+      "parent_id": "1081",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "facial motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "facial nerve motor nucleus",
+          "source": "ZFA:0000206",
+          "relation": "exact"
+        },
+        {
+          "text": "motor nucleus VII",
+          "source": "ZFA:0000206",
+          "relation": "exact"
+        },
+        {
+          "text": "nucleus motorius nervi facialis",
+          "source": "ZFA:0000206",
+          "relation": "exact"
+        },
+        {
+          "text": "nVII",
+          "source": "ZFA:0000206",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000206",
+        "name": "facial nerve motor nucleus",
+        "exact_synonyms": [
+          "facial motor nucleus",
+          "motor nucleus VII",
+          "nucleus motorius nervi facialis",
+          "nVII"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1072",
+      "region_name": "medial octavolateralis nucleus",
+      "parent_id": "1065",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "medial octavolateralis nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "intermediate octavolateral nucleus",
+          "source": "ZFA:0000291",
+          "relation": "exact"
+        },
+        {
+          "text": "medial octavolateralis nuclei",
+          "source": "ZFA:0000291",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000291",
+        "name": "medial octavolateralis nucleus",
+        "exact_synonyms": [
+          "intermediate octavolateral nucleus",
+          "medial octavolateralis nuclei"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1073",
+      "region_name": "stratum opticum (SO)",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "SO",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum opticum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum opticum (SO)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "strata opticum",
+          "source": "ZFA:0001349",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001349",
+        "name": "stratum opticum",
+        "exact_synonyms": [
+          "strata opticum"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1074",
+      "region_name": "vagus motor nucleus",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "vagus motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1075",
+      "region_name": "retinal arborization field 2",
+      "parent_id": "1044",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF2",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 2",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1076",
+      "region_name": "retinal arborization field 5",
+      "parent_id": "1127",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF5",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 5",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1077",
+      "region_name": "intermediate hypothalamus (remaining)",
+      "parent_id": "1112",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate hypothalamus (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1078",
+      "region_name": "pallium (dorsal telencephalon)",
+      "parent_id": "1142",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "dorsal telencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pallium",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pallium (dorsal telencephalon)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "area dorsalis telencephali",
+          "source": "ZFA:0000505",
+          "relation": "exact"
+        },
+        {
+          "text": "dorsal telencephalic area",
+          "source": "ZFA:0000505",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000505",
+        "name": "dorsal telencephalon",
+        "exact_synonyms": [
+          "area dorsalis telencephali",
+          "dorsal telencephalic area",
+          "pallium"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1079",
+      "region_name": "diffuse nucleus of the inferior lobe",
+      "parent_id": "1112",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "diffuse nucleus of the inferior lobe",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1080",
+      "region_name": "tectum & tori",
+      "parent_id": "1130",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "tectum & tori",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1081",
+      "region_name": "intermediate ventral medulla oblongata (entire)",
+      "parent_id": "1143",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate ventral medulla oblongata (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1082",
+      "region_name": "intermediate dorsal medulla oblongata stripe 2&3",
+      "parent_id": "1110",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate dorsal medulla oblongata stripe 2&3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1083",
+      "region_name": "retinal arborization field 4",
+      "parent_id": "1045",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF4",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 4",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1084",
+      "region_name": "retinal arborization field 3",
+      "parent_id": "1135",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1085",
+      "region_name": "cerebellum",
+      "parent_id": "1148",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "cerebellum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000100",
+        "name": "cerebellum",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1086",
+      "region_name": "abducens motor nucleus",
+      "parent_id": "1081",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "abducens motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "abducens motor nuclei",
+          "source": "ZFA:0000713",
+          "relation": "exact"
+        },
+        {
+          "text": "abducens nucleus",
+          "source": "ZFA:0000713",
+          "relation": "exact"
+        },
+        {
+          "text": "motor nucleus VI",
+          "source": "ZFA:0000713",
+          "relation": "exact"
+        },
+        {
+          "text": "nVI",
+          "source": "ZFA:0000713",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000713",
+        "name": "abducens motor nucleus",
+        "exact_synonyms": [
+          "abducens motor nuclei",
+          "abducens nucleus",
+          "motor nucleus VI",
+          "nVI"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1087",
+      "region_name": "tectum neuropil",
+      "parent_id": "1097",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "tectum neuropil",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1088",
+      "region_name": "torus longitudinalis",
+      "parent_id": "1080",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "torus longitudinalis",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "longitudinal torus",
+          "source": "ZFA:0000449",
+          "relation": "exact"
+        },
+        {
+          "text": "tori longitudinalis",
+          "source": "ZFA:0000449",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000449",
+        "name": "torus longitudinalis",
+        "exact_synonyms": [
+          "longitudinal torus",
+          "tori longitudinalis"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1089",
+      "region_name": "anterior (dorsal) trigeminal motor nucleus",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "anterior (dorsal) trigeminal motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1090",
+      "region_name": "inferior dorsal medulla oblongata stripe 2&3",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior dorsal medulla oblongata stripe 2&3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1091",
+      "region_name": "trigeminal ganglion",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "trigeminal ganglion",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "5th ganglion",
+          "source": "ZFA:0000295",
+          "relation": "exact"
+        },
+        {
+          "text": "fifth ganglion",
+          "source": "ZFA:0000295",
+          "relation": "exact"
+        },
+        {
+          "text": "gV",
+          "source": "ZFA:0000295",
+          "relation": "exact"
+        },
+        {
+          "text": "trigeminal ganglia",
+          "source": "ZFA:0000295",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000295",
+        "name": "trigeminal ganglion",
+        "exact_synonyms": [
+          "5th ganglion",
+          "fifth ganglion",
+          "gV",
+          "trigeminal ganglia"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1092",
+      "region_name": "superior raphe",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior raphe",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1093",
+      "region_name": "superior dorsal medulla oblongata stripe 1 (entire)",
+      "parent_id": "1065",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata stripe 1 (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1094",
+      "region_name": "stratum fibrosum et griseum superficiale (SFGS)",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "SFGS",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum fibrosum et griseum superficiale",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum fibrosum et griseum superficiale (SFGS)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "strata fibrosum et griseum superficiales",
+          "source": "ZFA:0001347",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001347",
+        "name": "stratum fibrosum et griseum superficiale",
+        "exact_synonyms": [
+          "strata fibrosum et griseum superficiales"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1095",
+      "region_name": "periventricular layer",
+      "parent_id": "1097",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "periventricular layer",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "periventricular grey zone",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "periventricular gray zone",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "periventricular grey zones",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "PGZ",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "strata periventriculare",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum griseum periventricular",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum periventriculare",
+          "source": "ZFA:0000516",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000516",
+        "name": "periventricular grey zone",
+        "exact_synonyms": [
+          "periventricular gray zone",
+          "periventricular grey zones",
+          "periventricular layer",
+          "PGZ",
+          "strata periventriculare",
+          "stratum griseum periventricular",
+          "stratum periventriculare"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1096",
+      "region_name": "medulla oblongata",
+      "parent_id": "1148",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000545",
+        "name": "medulla oblongata",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1097",
+      "region_name": "tectum",
+      "parent_id": "1080",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "tectum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "optic tectum",
+          "source": "ZFA:0000445",
+          "relation": "exact"
+        },
+        {
+          "text": "dorsal midbrain",
+          "source": "ZFA:0000445",
+          "relation": "exact"
+        },
+        {
+          "text": "mesencephalic tectum",
+          "source": "ZFA:0000445",
+          "relation": "exact"
+        },
+        {
+          "text": "tectal lobe",
+          "source": "ZFA:0000445",
+          "relation": "exact"
+        },
+        {
+          "text": "tectum opticum",
+          "source": "ZFA:0000445",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000445",
+        "name": "optic tectum",
+        "exact_synonyms": [
+          "dorsal midbrain",
+          "mesencephalic tectum",
+          "tectal lobe",
+          "tectum",
+          "tectum opticum"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1098",
+      "region_name": "hypothalamus",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "hypothalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000032",
+        "name": "hypothalamus",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1099",
+      "region_name": "superior dorsal medulla oblongata stripe 1 (remaining)",
+      "parent_id": "1093",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata stripe 1 (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1100",
+      "region_name": "ventral entopeduncular nucleus",
+      "parent_id": "1061",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "ventral entopeduncular nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1101",
+      "region_name": "peripheral nervous system",
+      "parent_id": "-1",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "peripheral nervous system",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pns",
+          "source": "ZFA:0000142",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000142",
+        "name": "peripheral nervous system",
+        "exact_synonyms": [
+          "pns"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1102",
+      "region_name": "prosencephalon (forebrain)",
+      "parent_id": "-1",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "forebrain",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "prosencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "prosencephalon (forebrain)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000109",
+        "name": "forebrain",
+        "exact_synonyms": [
+          "prosencephalon"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1103",
+      "region_name": "eminentia thalami (remaining)",
+      "parent_id": "1061",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "eminentia thalami (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1104",
+      "region_name": "inferior medulla oblongata",
+      "parent_id": "1096",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1105",
+      "region_name": "inferior dorsal medulla oblongata stripe 4",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior dorsal medulla oblongata stripe 4",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1106",
+      "region_name": "posterior tuberculum, anterior part (basal prosomere 3, ventral posterior tuberculum)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "basal prosomere 3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "posterior tuberculum, anterior part",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "posterior tuberculum, anterior part (basal prosomere 3, ventral posterior tuberculum)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "ventral posterior tuberculum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1107",
+      "region_name": "caudal hypothalamus",
+      "parent_id": "1098",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "caudal hypothalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1108",
+      "region_name": "posterior lateral line ganglion",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "posterior lateral line ganglion",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pLLg",
+          "source": "ZFA:0001314",
+          "relation": "exact"
+        },
+        {
+          "text": "posterior lateral line ganglia",
+          "source": "ZFA:0001314",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001314",
+        "name": "posterior lateral line ganglion",
+        "exact_synonyms": [
+          "pLLg",
+          "posterior lateral line ganglia"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1109",
+      "region_name": "inferior dorsal medulla oblongata stripe 5",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior dorsal medulla oblongata stripe 5",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1110",
+      "region_name": "intermediate dorsal medulla oblongata",
+      "parent_id": "1143",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate dorsal medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1111",
+      "region_name": "area postrema",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "area postrema",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0005146",
+        "name": "area postrema",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1112",
+      "region_name": "intermediate hypothalamus (entire)",
+      "parent_id": "1098",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate hypothalamus (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1113",
+      "region_name": "torus semicircularis",
+      "parent_id": "1080",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "torus semicircularis",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "semicircular torus",
+          "source": "ZFA:0000599",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000599",
+        "name": "torus semicircularis",
+        "exact_synonyms": [
+          "semicircular torus"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1114",
+      "region_name": "intermediate dorsal medulla oblongata stripe 1",
+      "parent_id": "1110",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate dorsal medulla oblongata stripe 1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1115",
+      "region_name": "retinal arborization field 6",
+      "parent_id": "1127",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF6",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 6",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1116",
+      "region_name": "ventral habenula",
+      "parent_id": "1063",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "ventral habenula",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1117",
+      "region_name": "retinal arborization field 1",
+      "parent_id": "1044",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1118",
+      "region_name": "stratum marginale (SM)",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "SM",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum marginale",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum marginale (SM)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "strata marginale",
+          "source": "ZFA:0001348",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum fibrosum marginale",
+          "source": "ZFA:0001348",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001348",
+        "name": "stratum marginale",
+        "exact_synonyms": [
+          "strata marginale",
+          "stratum fibrosum marginale"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1119",
+      "region_name": "retinal arborization field 8",
+      "parent_id": "1127",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF8",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 8",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1120",
+      "region_name": "interpeduncular nucleus",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "interpeduncular nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1121",
+      "region_name": "rostral hypothalamus",
+      "parent_id": "1098",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "rostral hypothalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1122",
+      "region_name": "medial tegmentum (entire)",
+      "parent_id": "1049",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "medial tegmentum (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1123",
+      "region_name": "boundary zone between SAC and periventricular layer",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "boundary zone between SAC and periventricular layer",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1124",
+      "region_name": "superior dorsal medulla oblongata stripe 2&3",
+      "parent_id": "1065",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior dorsal medulla oblongata stripe 2&3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1125",
+      "region_name": "octaval ganglion",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "octaval ganglion",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "statoacoustic (VIII) ganglion",
+          "source": "ZFA:0000588",
+          "relation": "exact"
+        },
+        {
+          "text": "auditory ganglion",
+          "source": "ZFA:0000588",
+          "relation": "exact"
+        },
+        {
+          "text": "gVIII",
+          "source": "ZFA:0000588",
+          "relation": "exact"
+        },
+        {
+          "text": "sag",
+          "source": "ZFA:0000588",
+          "relation": "exact"
+        },
+        {
+          "text": "statoacoustic ganglia",
+          "source": "ZFA:0000588",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000588",
+        "name": "statoacoustic (VIII) ganglion",
+        "exact_synonyms": [
+          "auditory ganglion",
+          "gVIII",
+          "octaval ganglion",
+          "sag",
+          "statoacoustic ganglia"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1126",
+      "region_name": "retinal arborization field 9",
+      "parent_id": "1127",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF9",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 9",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1127",
+      "region_name": "pretectum (alar prosomere 1)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "alar prosomere 1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pretectum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "pretectum (alar prosomere 1)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000418",
+        "name": "pretectum",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1128",
+      "region_name": "retinal arborization field 7",
+      "parent_id": "1127",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "AF7",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "retinal arborization field 7",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1129",
+      "region_name": "medial tegmentum (remaining)",
+      "parent_id": "1122",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "medial tegmentum (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1130",
+      "region_name": "mesencephalon (midbrain)",
+      "parent_id": "-1",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "mesencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "mesencephalon (midbrain)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "midbrain",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000128",
+        "name": "midbrain",
+        "exact_synonyms": [
+          "mesencephalon"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1131",
+      "region_name": "lateral tegmentum",
+      "parent_id": "1049",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "lateral tegmentum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1132",
+      "region_name": "glossopharyngeal ganglion",
+      "parent_id": "1101",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "glossopharyngeal ganglion",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "gIX",
+          "source": "ZFA:0001301",
+          "relation": "exact"
+        },
+        {
+          "text": "petrosal ganglion",
+          "source": "ZFA:0001301",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001301",
+        "name": "glossopharyngeal ganglion",
+        "exact_synonyms": [
+          "gIX",
+          "petrosal ganglion"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1133",
+      "region_name": "lateral reticular nucleus",
+      "parent_id": "1059",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "lateral reticular nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "lateral reticular nuclei",
+          "source": "ZFA:0000535",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000535",
+        "name": "lateral reticular nucleus",
+        "exact_synonyms": [
+          "lateral reticular nuclei"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1134",
+      "region_name": "superior ventral medulla oblongata (entire)",
+      "parent_id": "1068",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior ventral medulla oblongata (entire)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1135",
+      "region_name": "prethalamus (alar prosomere 3, ventral thalamus)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "alar prosomere 3",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "prethalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "prethalamus (alar prosomere 3, ventral thalamus)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "ventral thalamus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000458",
+        "name": "ventral thalamus",
+        "exact_synonyms": [
+          "prethalamus"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1136",
+      "region_name": "vagal sensory lobe",
+      "parent_id": "1050",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "vagal sensory lobe",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1137",
+      "region_name": "oculomotor nucleus",
+      "parent_id": "1122",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "oculomotor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "motor nucleus III",
+          "source": "ZFA:0000553",
+          "relation": "exact"
+        },
+        {
+          "text": "nIII",
+          "source": "ZFA:0000553",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000553",
+        "name": "oculomotor nucleus",
+        "exact_synonyms": [
+          "motor nucleus III",
+          "nIII"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1138",
+      "region_name": "locus coeruleus",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "locus coeruleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "loci coeruleus",
+          "source": "ZFA:0000539",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000539",
+        "name": "locus coeruleus",
+        "exact_synonyms": [
+          "loci coeruleus"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1139",
+      "region_name": "olfactory bulb",
+      "parent_id": "1142",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "olfactory bulb",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "bulbus olfactorius",
+          "source": "ZFA:0000402",
+          "relation": "exact"
+        },
+        {
+          "text": "olfactory lobe",
+          "source": "ZFA:0000402",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000402",
+        "name": "olfactory bulb",
+        "exact_synonyms": [
+          "bulbus olfactorius",
+          "olfactory lobe"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1140",
+      "region_name": "stratum album centrale (SAC)",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "SAC",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum album centrale",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum album centrale (SAC)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "strata album centrales",
+          "source": "ZFA:0001351",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001351",
+        "name": "stratum album centrale",
+        "exact_synonyms": [
+          "strata album centrales"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1141",
+      "region_name": "inferior ventral medulla oblongata (remaining)",
+      "parent_id": "1059",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "inferior ventral medulla oblongata (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1142",
+      "region_name": "telencephalon",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "telencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000079",
+        "name": "telencephalon",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1143",
+      "region_name": "intermediate medulla oblongata",
+      "parent_id": "1096",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "intermediate medulla oblongata",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1144",
+      "region_name": "posterior (ventral) trigeminal motor nucleus",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "posterior (ventral) trigeminal motor nucleus",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1145",
+      "region_name": "superior ventral medulla oblongata (remaining)",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "superior ventral medulla oblongata (remaining)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1146",
+      "region_name": "stratum griseum centrale (SGC)",
+      "parent_id": "1087",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "SGC",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum griseum centrale",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "stratum griseum centrale (SGC)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0001350",
+        "name": "stratum griseum centrale",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1147",
+      "region_name": "nucleus isthmi",
+      "parent_id": "1134",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "nucleus isthmi",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000398",
+        "name": "nucleus isthmi",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1148",
+      "region_name": "rhombencephalon (hindbrain)",
+      "parent_id": "-1",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "hindbrain",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "rhombencephalon",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "rhombencephalon (hindbrain)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0000029",
+        "name": "hindbrain",
+        "exact_synonyms": [
+          "rhombencephalon"
+        ]
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1149",
+      "region_name": "glutamatergic domain of the nucleus isthmi",
+      "parent_id": "1147",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "glutamatergic domain of the nucleus isthmi",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1150",
+      "region_name": "posterior cholinergic domain of the nucleus isthmi",
+      "parent_id": "1147",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "posterior cholinergic domain of the nucleus isthmi",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1151",
+      "region_name": "gabaergic domain of the nucleus isthmi",
+      "parent_id": "1147",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "gabaergic domain of the nucleus isthmi",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1152",
+      "region_name": "anterior cholinergic domain of the nucleus isthmi",
+      "parent_id": "1147",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "anterior cholinergic domain of the nucleus isthmi",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1153",
+      "region_name": "posterior tuberculum, posterior part (basal prosomere 2, dorsal posterior tuberculum)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "basal prosomere 2",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "dorsal posterior tuberculum",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "posterior tuberculum, posterior part",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "posterior tuberculum, posterior part (basal prosomere 2, dorsal posterior tuberculum)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1154",
+      "region_name": "region of the nucleus of the medial longitudinal fascicle (basal prosomere 1)",
+      "parent_id": "1102",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "basal prosomere 1",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "region of the nucleus of the medial longitudinal fascicle",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        },
+        {
+          "text": "region of the nucleus of the medial longitudinal fascicle (basal prosomere 1)",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": {
+        "id": "ZFA:0005871",
+        "name": "region of the nucleus of the medial longitudinal fascicle",
+        "exact_synonyms": []
+      },
+      "ambiguous_zfa_matches": []
+    },
+    {
+      "region_id": "1155",
+      "region_name": "nucleus of the medial longitudinal fascicle",
+      "parent_id": "1154",
+      "atlas_version": "2.0",
+      "aliases": [
+        {
+          "text": "nucleus of the medial longitudinal fascicle",
+          "source": "mapZebrain name/short_name/name_across_versions",
+          "relation": "exact"
+        }
+      ],
+      "zfa_match": null,
+      "ambiguous_zfa_matches": []
+    }
+  ]
+}
